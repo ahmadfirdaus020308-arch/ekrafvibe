@@ -1,0 +1,81 @@
+/* Gaya kustom tema cerah studio Gen Z Sport */
+@keyframes kickSwing {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  45% {
+    transform: rotate(-38deg);
+  }
+  65% {
+    transform: rotate(28deg);
+  }
+}
+
+@keyframes ballFlight {
+  0%, 50% {
+    transform: translate(404px, 264px) rotate(0deg);
+  }
+  75% {
+    transform: translate(780px, 195px) rotate(360deg);
+  }
+  92% {
+    transform: translate(980px, 266px) rotate(540deg);
+  }
+  100% {
+    transform: translate(404px, 264px) rotate(720deg);
+  }
+}
+
+@keyframes patrolA {
+  0%, 100% {
+    transform: translate(620px, 212px);
+  }
+  50% {
+    transform: translate(730px, 216px);
+  }
+}
+
+@keyframes patrolB {
+  0%, 100% {
+    transform: translate(880px, 206px);
+  }
+  50% {
+    transform: translate(790px, 210px);
+  }
+}
+
+.kicking-leg {
+  transform-origin: 5px 12px;
+  animation: kickSwing 2.6s ease-in-out infinite;
+}
+
+.soccer-ball {
+  transform: translate(404px, 264px);
+  animation: ballFlight 2.6s ease-in-out infinite;
+}
+
+.bg-player-a {
+  animation: patrolA 4.5s ease-in-out infinite;
+}
+
+.bg-player-b {
+  animation: patrolB 5s ease-in-out infinite;
+}
+
+.anim-paused .kicking-leg,
+.anim-paused .soccer-ball,
+.anim-paused .bg-player-a,
+.anim-paused .bg-player-b {
+  animation-play-state: paused;
+}
+
+.kick-burst .kicking-leg {
+  animation: none;
+  transform: rotate(28deg);
+}
+
+.kick-burst .soccer-ball {
+  animation: none;
+  transform: translate(860px, 212px) rotate(420deg);
+  transition: transform 0.45s cubic-bezier(0.2, 0.8, 0.2, 1);
+}

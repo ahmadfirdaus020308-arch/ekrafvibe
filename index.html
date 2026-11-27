@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' https://cdn.tailwindcss.com; script-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com; style-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com; img-src 'self' data:; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self';" />
+  <title>Gen Z Sport — Studio Full-Kit &amp; Pakar Olah Raga</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased selection:bg-emerald-600 selection:text-white">
+  <header class="sticky top-0 z-30 border-b border-slate-200/80 bg-white/90 backdrop-blur">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6">
+      <div class="flex items-center gap-3">
+        <div class="flex h-11 w-11 items-center justify-center rounded-2xl bg-gradient-to-br from-emerald-700 via-emerald-600 to-slate-900 text-white shadow-sm ring-1 ring-emerald-700/20">
+          <svg viewBox="0 0 48 48" class="h-8 w-8" role="img" aria-label="Logo Gen Z Sport">
+            <circle cx="24" cy="24" r="18" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-dasharray="78 14" />
+            <polygon points="24,12 31,17 28,26 20,26 17,17" fill="#ffffff" opacity="0.22" stroke="#ffffff" stroke-width="1.8" />
+            <path d="M13 31 L27 15 L25 23 L35 17 L21 33 L23 25 Z" fill="#fde047" />
+          </svg>
+        </div>
+        <div>
+          <span class="block text-base font-extrabold tracking-tight text-slate-900">Gen Z Sport</span>
+          <span class="block text-xs font-medium text-emerald-700">Studio Jersey, Celana &amp; Sepatu Bola</span>
+        </div>
+      </div>
+      <nav aria-label="Navigasi langkah" class="hidden items-center gap-2 md:flex">
+        <button type="button" data-step-btn="1" class="step-pill rounded-full px-3.5 py-1.5 text-xs font-semibold transition">1. Pilih Kit</button>
+        <button type="button" data-step-btn="2" class="step-pill rounded-full px-3.5 py-1.5 text-xs font-semibold transition">2. Pakar Olah Raga</button>
+        <button type="button" data-step-btn="3" class="step-pill rounded-full px-3.5 py-1.5 text-xs font-semibold transition">3. Harga &amp; Data</button>
+        <button type="button" data-step-btn="4" class="step-pill rounded-full px-3.5 py-1.5 text-xs font-semibold transition">4. Konfirmasi</button>
+      </nav>
+      <div class="flex items-center gap-2">
+        <button type="button" id="toggleAnimBtn" class="rounded-xl border border-slate-300 bg-white px-3 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-100">Jeda Animasi</button>
+        <button type="button" id="kickBallBtn" class="rounded-xl bg-emerald-700 px-3.5 py-2 text-xs font-semibold text-white shadow-sm hover:bg-emerald-800">Tendang Bola</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="border-b border-slate-200 bg-gradient-to-b from-sky-100 via-emerald-50 to-white">
+    <div class="mx-auto max-w-6xl px-4 py-6 sm:px-6">
+      <div class="relative overflow-hidden rounded-3xl border border-emerald-200/80 bg-white shadow-sm">
+        <svg id="stadiumHeroSvg" viewBox="0 0 1200 340" class="h-64 w-full sm:h-72 md:h-80" role="img" aria-label="Animasi pemain sepak bola bermain dan menendang bola di lapangan cerah">
+          <defs>
+            <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#bae6fd" />
+              <stop offset="65%" stop-color="#ecfdf5" />
+              <stop offset="100%" stop-color="#ffffff" />
+            </linearGradient>
+            <linearGradient id="pitchGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#22c55e" />
+              <stop offset="100%" stop-color="#15803d" />
+            </linearGradient>
+          </defs>
+          <rect x="0" y="0" width="1200" height="215" fill="url(#skyGrad)" />
+          <circle cx="1030" cy="68" r="36" fill="#fde047" opacity="0.85" />
+          <path d="M90 88 Q120 62 155 82 Q185 68 215 90 Z" fill="#ffffff" opacity="0.9" />
+          <path d="M520 64 Q550 40 582 58 Q610 46 635 66 Z" fill="#ffffff" opacity="0.85" />
+          <rect x="0" y="210" width="1200" height="130" fill="url(#pitchGrad)" />
+          <line x1="0" y1="210" x2="1200" y2="210" stroke="#dcfce7" stroke-width="3" />
+          <ellipse cx="600" cy="272" rx="180" ry="34" fill="none" stroke="#ffffff" stroke-width="2.5" opacity="0.65" />
+          <line x1="600" y1="215" x2="600" y2="335" stroke="#ffffff" stroke-width="2.5" opacity="0.55" />
+
+          <!-- Pemain latar belakang bergerak -->
+          <g class="bg-player-a">
+            <ellipse cx="0" cy="48" rx="14" ry="4" fill="#052e16" opacity="0.28" />
+            <circle cx="0" cy="-26" r="8" fill="#fed7aa" />
+            <rect x="-8" y="-17" width="16" height="24" rx="4" fill="#0f172a" />
+            <line x1="-4" y1="7" x2="-9" y2="46" stroke="#0f172a" stroke-width="5" stroke-linecap="round" />
+            <line x1="4" y1="7" x2="10" y2="46" stroke="#0f172a" stroke-width="5" stroke-linecap="round" />
+          </g>
+
+          <g class="bg-player-b">
+            <ellipse cx="0" cy="48" rx="14" ry="4" fill="#052e16" opacity="0.28" />
+            <circle cx="0" cy="-26" r="8" fill="#fdba74" />
+            <rect x="-8" y="-17" width="16" height="24" rx="4" fill="#0284c7" />
+            <line x1="-4" y1="7" x2="-8" y2="46" stroke="#0f172a" stroke-width="5" stroke-linecap="round" />
+            <line x1="4" y1="7" x2="9" y2="46" stroke="#0f172a" stroke-width="5" stroke-linecap="round" />
+          </g>
+
+          <!-- Pemain utama menendang bola -->
+          <g transform="translate(360, 226)">
+            <ellipse cx="0" cy="64" rx="28" ry="7" fill="#052e16" opacity="0.35" />
+            <!-- Kaki tumpu -->
+            <line x1="-6" y1="12" x2="-12" y2="58" stroke="#0f172a" stroke-width="8" stroke-linecap="round" />
+            <ellipse cx="-14" cy="60" rx="11" ry="5" fill="#15803d" />
+            <!-- Kaki tendang beranimasi -->
+            <g class="kicking-leg">
+              <line x1="5" y1="12" x2="26" y2="40" stroke="#0f172a" stroke-width="8" stroke-linecap="round" />
+              <ellipse cx="30" cy="43" rx="12" ry="5" fill="#16a34a" />
+            </g>
+            <!-- Celana bola & Jersey -->
+            <rect x="-15" y="-6" width="30" height="20" rx="5" fill="#0f172a" />
+            <rect x="-17" y="-42" width="34" height="38" rx="7" fill="#15803d" />
+            <text x="0" y="-18" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="800">10</text>
+            <!-- Kepala -->
+            <circle cx="0" cy="-55" r="12" fill="#fed7aa" />
+            <path d="M-12 -57 Q0 -70 12 -57 Q6 -62 0 -61 Q-6 -62 -12 -57 Z" fill="#1e293b" />
+          </g>
+
+          <!-- Bola sepak beranimasi -->
+          <g class="soccer-ball">
+            <ellipse cx="0" cy="24" rx="16" ry="4" fill="#052e16" opacity="0.3" />
+            <circle cx="0" cy="0" r="16" fill="#ffffff" stroke="#0f172a" stroke-width="2" />
+            <polygon points="0,-6 6,-2 4,5 -4,5 -6,-2" fill="#0f172a" />
+          </g>
+        </svg>
+
+        <div class="flex flex-col justify-between gap-4 border-t border-slate-100 bg-slate-50/90 px-5 py-4 sm:flex-row sm:items-center">
+          <div>
+            <h1 class="text-lg font-extrabold text-slate-900 sm:text-xl">Gen Z Sport — Custom Jersey, Celana Bola &amp; Sepatu Bola</h1>
+            <p class="text-xs text-slate-600 sm:text-sm">Rakit perlengkapan bertanding langkah demi langkah dengan panduan Pakar Olah Raga dan kalkulasi harga transparan.</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2 text-xs font-semibold">
+            <span class="rounded-full bg-emerald-100 px-3 py-1 text-emerald-800">Dry-Fit Adem</span>
+            <span class="rounded-full bg-sky-100 px-3 py-1 text-sky-800">Pul FG / AG / TF</span>
+            <span class="rounded-full bg-amber-100 px-3 py-1 text-amber-800">Diskon Tim Otomatis</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="mx-auto max-w-6xl px-4 py-8 sm:px-6">
+    <!-- Navigasi step mobile -->
+    <div class="mb-6 grid grid-cols-4 gap-2 md:hidden">
+      <button type="button" data-step-btn="1" class="step-pill rounded-xl px-2 py-2 text-center text-xs font-bold">1. Kit</button>
+      <button type="button" data-step-btn="2" class="step-pill rounded-xl px-2 py-2 text-center text-xs font-bold">2. Pakar</button>
+      <button type="button" data-step-btn="3" class="step-pill rounded-xl px-2 py-2 text-center text-xs font-bold">3. Harga</button>
+      <button type="button" data-step-btn="4" class="step-pill rounded-xl px-2 py-2 text-center text-xs font-bold">4. Selesai</button>
+    </div>
+
+    <!-- HALAMAN 1: PILIH & CUSTOM KIT -->
+    <section id="step-1" class="step-panel grid gap-6 lg:grid-cols-12">
+      <div class="space-y-5 rounded-3xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6 lg:col-span-7">
+        <div class="flex items-center justify-between border-b border-slate-100 pb-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">Halaman 1 dari 4</span>
+            <h2 class="text-xl font-extrabold text-slate-900">Pilih &amp; Custom Jersey, Celana Bola &amp; Sepatu Bola</h2>
+          </div>
+        </div>
+
+        <div class="grid gap-4 sm:grid-cols-2">
+          <div>
+            <label for="clubNameInput" class="mb-1.5 block text-xs font-bold uppercase text-slate-600">Nama Tim / Klub</label>
+            <input id="clubNameInput" type="text" maxlength="24" value="GARUDA MUDA" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm font-semibold text-slate-900 focus:border-emerald-600 focus:bg-white focus:outline-none" />
+          </div>
+          <div>
+            <label for="playerNumInput" class="mb-1.5 block text-xs font-bold uppercase text-slate-600">Nomor Punggung &amp; Celana</label>
+            <input id="playerNumInput" type="text" maxlength="3" value="07" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm font-semibold text-slate-900 focus:border-emerald-600 focus:bg-white focus:outline-none" />
+          </div>
+        </div>
+
+        <div class="grid gap-4 sm:grid-cols-3">
+          <div>
+            <label for="jerseyColorSelect" class="mb-1.5 block text-xs font-bold uppercase text-slate-600">Warna Jersey</label>
+            <select id="jerseyColorSelect" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-3 py-2.5 text-sm font-semibold text-slate-900">
+              <option value="#15803d" selected>Hijau Stadion</option>
+              <option value="#0f172a">Navy Pro</option>
+              <option value="#dc2626">Merah Juara</option>
+              <option value="#0284c7">Biru Langit</option>
+              <option value="#f8fafc">Putih Bersih</option>
+            </select>
+          </div>
+          <div>
+            <label for="shortsColorSelect" class="mb-1.5 block text-xs font-bold uppercase text-slate-600">Warna Celana Bola</label>
+            <select id="shortsColorSelect" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-3 py-2.5 text-sm font-semibold text-slate-900">
+              <option value="#0f172a" selected>Hitam / Navy</option>
+              <option value="#15803d">Hijau Stadion</option>
+              <option value="#ffffff">Putih Klasik</option>
+              <option value="#b91c1c">Merah Marun</option>
+            </select>
+          </div>
+          <div>
+            <label for="bootModelSelect" class="mb-1.5 block text-xs font-bold uppercase text-slate-600">Sepatu Bola</label>
+            <select id="bootModelSelect" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-3 py-2.5 text-sm font-semibold text-slate-900">
+              <option value="Veloce Sprint Pro" data-price="490000" data-color="#16a34a" selected>Veloce Sprint Pro (Rp490rb)</option>
+              <option value="Maestro Touch Elite" data-price="540000" data-color="#0284c7">Maestro Touch Elite (Rp540rb)</option>
+              <option value="Titan Strike Carbon" data-price="590000" data-color="#f97316">Titan Strike Carbon (Rp590rb)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid gap-4 sm:grid-cols-2">
+          <div>
+            <label for="studTypeSelect" class="mb-1.5 block text-xs font-bold uppercase text-slate-600">Tipe Pul Sepatu</label>
+            <select id="studTypeSelect" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-3 py-2.5 text-sm font-semibold text-slate-900">
+              <option value="FG" selected>FG — Rumput Asli (Firm Ground)</option>
+              <option value="AG">AG — Rumput Sintetis (Artificial Grass)</option>
+              <option value="TF">TF — Turf / Lapangan Keras (Turf)</option>
+            </select>
+          </div>
+          <div>
+            <label for="bootSizeSelect" class="mb-1.5 block text-xs font-bold uppercase text-slate-600">Ukuran Sepatu (EU)</label>
+            <select id="bootSizeSelect" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-3 py-2.5 text-sm font-semibold text-slate-900">
+              <option value="EU 39">EU 39</option>
+              <option value="EU 40">EU 40</option>
+              <option value="EU 41" selected>EU 41</option>
+              <option value="EU 42">EU 42</option>
+              <option value="EU 43">EU 43</option>
+              <option value="EU 44">EU 44</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="flex justify-end pt-2">
+          <button type="button" data-next-step="2" class="rounded-xl bg-emerald-700 px-5 py-3 text-sm font-bold text-white shadow-sm hover:bg-emerald-800">Lanjut ke Pakar Olah Raga &rarr;</button>
+        </div>
+      </div>
+
+      <!-- Pratinjau real-time item realistis -->
+      <div class="rounded-3xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6 lg:col-span-5">
+        <div class="mb-3 flex items-center justify-between">
+          <h3 class="text-sm font-extrabold uppercase tracking-wider text-slate-700">Pratinjau Full-Kit Realistis</h3>
+          <span id="previewStudBadge" class="rounded-full bg-emerald-100 px-2.5 py-0.5 text-xs font-bold text-emerald-800">Pul FG</span>
+        </div>
+
+        <div class="rounded-2xl border border-slate-200 bg-gradient-to-b from-slate-50 to-emerald-50/50 p-4">
+          <svg viewBox="0 0 360 350" class="mx-auto h-72 w-full" role="img" aria-label="Pratinjau jersey, celana bola, dan sepatu bola">
+            <defs>
+              <linearGradient id="jerseySheen" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#ffffff" stop-opacity="0.25" />
+                <stop offset="50%" stop-color="#ffffff" stop-opacity="0" />
+                <stop offset="100%" stop-color="#000000" stop-opacity="0.14" />
+              </linearGradient>
+            </defs>
+            <ellipse cx="180" cy="326" rx="115" ry="12" fill="#0f172a" opacity="0.12" />
+
+            <!-- Jersey -->
+            <path id="svgJerseyBody" d="M128 36 L156 26 Q180 38 204 26 L232 36 L268 78 L244 100 L224 78 L224 166 L136 166 L136 78 L116 100 L92 78 Z" fill="#15803d" stroke="#0f172a" stroke-width="2" />
+            <path d="M128 36 L156 26 Q180 38 204 26 L232 36 L268 78 L244 100 L224 78 L224 166 L136 166 L136 78 L116 100 L92 78 Z" fill="url(#jerseySheen)" />
+            <text id="svgClubLabel" x="180" y="88" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="800" stroke="#0f172a" stroke-width="0.4">GARUDA MUDA</text>
+            <text id="svgJerseyNum" x="180" y="128" text-anchor="middle" fill="#ffffff" font-size="30" font-weight="900" stroke="#0f172a" stroke-width="0.6">07</text>
+
+            <!-- Celana Bola -->
+            <path id="svgShortsBody" d="M136 172 L224 172 L236 254 L186 254 L180 208 L174 254 L124 254 Z" fill="#0f172a" stroke="#0f172a" stroke-width="2" />
+            <line x1="168" y1="178" x2="192" y2="178" stroke="#f8fafc" stroke-width="2" stroke-dasharray="4 3" />
+            <text id="svgShortsNum" x="208" y="232" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="800">07</text>
+
+            <!-- Sepatu Bola Kiri & Kanan -->
+            <g transform="translate(88, 274)">
+              <path d="M8 14 L54 8 Q74 8 82 22 L82 28 L4 28 Z" id="svgBootLeft" fill="#16a34a" stroke="#0f172a" stroke-width="2" />
+              <path d="M24 12 L42 10 L46 18 L26 20 Z" fill="#ffffff" opacity="0.85" />
+              <g id="svgStudsLeft"></g>
+            </g>
+            <g transform="translate(190, 274)">
+              <path d="M8 14 L54 8 Q74 8 82 22 L82 28 L4 28 Z" id="svgBootRight" fill="#16a34a" stroke="#0f172a" stroke-width="2" />
+              <path d="M24 12 L42 10 L46 18 L26 20 Z" fill="#ffffff" opacity="0.85" />
+              <g id="svgStudsRight"></g>
+            </g>
+          </svg>
+        </div>
+
+        <div class="mt-4 space-y-1.5 rounded-2xl bg-slate-50 p-3.5 text-xs text-slate-700">
+          <div class="flex justify-between"><span>Jersey + Celana Bola Custom</span><span class="font-bold text-slate-900">Rp165.000 / set</span></div>
+          <div class="flex justify-between"><span>Sepatu Bola (<span id="summaryBootName">Veloce Sprint Pro</span>)</span><span id="summaryBootPrice" class="font-bold text-slate-900">Rp490.000</span></div>
+          <div class="flex justify-between border-t border-slate-200 pt-1.5 text-sm font-extrabold text-emerald-700"><span>Total Per Pemain</span><span id="summaryUnitTotal">Rp655.000</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HALAMAN 2: PAKAR OLAH RAGA -->
+    <section id="step-2" class="step-panel hidden rounded-3xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6">
+      <div class="mb-5 border-b border-slate-100 pb-4">
+        <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">Halaman 2 dari 4</span>
+        <h2 class="text-xl font-extrabold text-slate-900">Konsultasi Pakar Olah Raga</h2>
+        <p class="text-sm text-slate-600">Sesuaikan rekomendasi bahan jersey, potongan celana bola, dan tipe pul sepatu berdasarkan kebutuhan bermain Anda.</p>
+      </div>
+
+      <div class="grid gap-4 md:grid-cols-3">
+        <div>
+          <label for="roleSelect" class="mb-1.5 block text-xs font-bold uppercase text-slate-600">Posisi Bermain</label>
+          <select id="roleSelect" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm font-semibold text-slate-900">
+            <option value="winger" selected>Winger / Striker (Sprint &amp; Akselerasi)</option>
+            <option value="midfielder">Gelandang (Stamina &amp; Kontrol Bola)</option>
+            <option value="defender">Bek / Kiper (Duel &amp; Stabilitas)</option>
+          </select>
+        </div>
+        <div>
+          <label for="fieldSelect" class="mb-1.5 block text-xs font-bold uppercase text-slate-600">Jenis Lapangan</label>
+          <select id="fieldSelect" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm font-semibold text-slate-900">
+            <option value="FG" selected>Rumput Asli (Natural Grass)</option>
+            <option value="AG">Rumput Sintetis (Mini Soccer / Matras)</option>
+            <option value="TF">Turf / Lapangan Keras</option>
+          </select>
+        </div>
+        <div>
+          <label for="weatherSelect" class="mb-1.5 block text-xs font-bold uppercase text-slate-600">Cuaca &amp; Intensitas</label>
+          <select id="weatherSelect" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm font-semibold text-slate-900">
+            <option value="hot" selected>Siang Terik / Gerah Tinggi</option>
+            <option value="rain">Hujan / Lembap Licin</option>
+            <option value="cool">Sore / Malam Sejuk</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="expertCard" class="mt-6 rounded-2xl border border-emerald-200 bg-emerald-50/70 p-5">
+        <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
+          <div>
+            <h3 id="expertTitle" class="text-base font-extrabold text-emerald-950">Rekomendasi Pakar Olah Raga</h3>
+            <p id="expertDesc" class="mt-1 text-sm text-slate-700"></p>
+          </div>
+          <button type="button" id="applyExpertBtn" class="shrink-0 rounded-xl bg-emerald-700 px-4 py-2.5 text-xs font-bold text-white shadow-sm hover:bg-emerald-800">Terapkan ke Kit</button>
+        </div>
+      </div>
+
+      <div class="mt-6 flex items-center justify-between pt-2">
+        <button type="button" data-prev-step="1" class="rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm font-bold text-slate-700 hover:bg-slate-100">&larr; Kembali</button>
+        <button type="button" data-next-step="3" class="rounded-xl bg-emerald-700 px-5 py-3 text-sm font-bold text-white shadow-sm hover:bg-emerald-800">Lanjut ke Harga &amp; Data &rarr;</button>
+      </div>
+    </section>
+
+    <!-- HALAMAN 3: DATA & HITUNG HARGA -->
+    <section id="step-3" class="step-panel hidden grid gap-6 lg:grid-cols-12">
+      <div class="space-y-4 rounded-3xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6 lg:col-span-7">
+        <div class="border-b border-slate-100 pb-4">
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">Halaman 3 dari 4</span>
+          <h2 class="text-xl font-extrabold text-slate-900">Data Pemesan &amp; Kalkulasi Paket</h2>
+        </div>
+
+        <div class="grid gap-4 sm:grid-cols-2">
+          <div>
+            <label for="buyerNameInput" class="mb-1.5 block text-xs font-bold uppercase text-slate-600">Nama Pemesan</label>
+            <input id="buyerNameInput" type="text" maxlength="50" placeholder="Contoh: Ahmad Firdaus" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm font-medium text-slate-900 focus:border-emerald-600 focus:bg-white focus:outline-none" />
+          </div>
+          <div>
+            <label for="buyerCityInput" class="mb-1.5 block text-xs font-bold uppercase text-slate-600">Kota Pengiriman</label>
+            <input id="buyerCityInput" type="text" maxlength="40" placeholder="Contoh: Medan" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm font-medium text-slate-900 focus:border-emerald-600 focus:bg-white focus:outline-none" />
+          </div>
+        </div>
+
+        <div class="grid gap-4 sm:grid-cols-2">
+          <div>
+            <label for="qtyInput" class="mb-1.5 block text-xs font-bold uppercase text-slate-600">Jumlah Paket (Min. 1)</label>
+            <input id="qtyInput" type="number" min="1" max="100" value="1" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm font-semibold text-slate-900 focus:border-emerald-600 focus:bg-white focus:outline-none" />
+          </div>
+          <div>
+            <label for="shippingSelect" class="mb-1.5 block text-xs font-bold uppercase text-slate-600">Layanan Pengiriman</label>
+            <select id="shippingSelect" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-3 py-2.5 text-sm font-semibold text-slate-900">
+              <option value="20000" selected>Reguler Kargo (Rp20.000)</option>
+              <option value="35000">Kilat Ekspres (Rp35.000)</option>
+            </select>
+          </div>
+        </div>
+
+        <p id="formErrorMsg" class="hidden rounded-xl bg-rose-50 px-3.5 py-2 text-xs font-semibold text-rose-700"></p>
+
+        <div class="flex items-center justify-between pt-2">
+          <button type="button" data-prev-step="2" class="rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm font-bold text-slate-700 hover:bg-slate-100">&larr; Kembali</button>
+          <button type="button" id="submitOrderBtn" class="rounded-xl bg-emerald-700 px-5 py-3 text-sm font-bold text-white shadow-sm hover:bg-emerald-800">Buat Ringkasan Pesanan</button>
+        </div>
+      </div>
+
+      <div class="rounded-3xl border border-slate-200 bg-white p-5 shadow-sm sm:p-6 lg:col-span-5">
+        <h3 class="mb-4 text-sm font-extrabold uppercase tracking-wider text-slate-700">Rincian Biaya Otomatis</h3>
+        <dl class="space-y-2.5 text-sm">
+          <div class="flex justify-between"><dt class="text-slate-600">Harga Satuan Full-Kit</dt><dd id="calcUnitPrice" class="font-bold text-slate-900">Rp655.000</dd></div>
+          <div class="flex justify-between"><dt class="text-slate-600">Jumlah Paket</dt><dd id="calcQty" class="font-bold text-slate-900">1</dd></div>
+          <div class="flex justify-between"><dt class="text-slate-600">Diskon Tim (5+ paket: 10%)</dt><dd id="calcDiscount" class="font-bold text-emerald-700">-Rp0</dd></div>
+          <div class="flex justify-between"><dt class="text-slate-600">Ongkos Kirim</dt><dd id="calcShipping" class="font-bold text-slate-900">Rp20.000</dd></div>
+          <div class="flex justify-between border-t border-slate-200 pt-3 text-base font-extrabold text-slate-950"><dt>Total Bayar</dt><dd id="calcGrandTotal" class="text-emerald-700">Rp675.000</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- HALAMAN 4: KONFIRMASI PESANAN -->
+    <section id="step-4" class="step-panel hidden rounded-3xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
+      <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">Halaman 4 dari 4</span>
+      <h2 class="mt-1 text-2xl font-extrabold text-slate-900">Konfirmasi Pesanan Siap Diproses</h2>
+      <p class="mt-1 text-sm text-slate-600">Seluruh data berikut ditampilkan aman dengan metode <code class="rounded bg-slate-100 px-1.5 py-0.5 text-xs">textContent</code>.</p>
+
+      <div id="orderSummaryBox" class="mt-6 grid gap-3 rounded-2xl border border-emerald-200 bg-emerald-50/60 p-5 text-sm sm:grid-cols-2">
+        <div><span class="block text-xs font-bold uppercase text-slate-500">Pemesan &amp; Kota</span><span id="confBuyer" class="font-bold text-slate-900">-</span></div>
+        <div><span class="block text-xs font-bold uppercase text-slate-500">Tim &amp; Nomor</span><span id="confClub" class="font-bold text-slate-900">-</span></div>
+        <div><span class="block text-xs font-bold uppercase text-slate-500">Sepatu &amp; Pul</span><span id="confBoot" class="font-bold text-slate-900">-</span></div>
+        <div><span class="block text-xs font-bold uppercase text-slate-500">Total Pembayaran</span><span id="confTotal" class="text-base font-extrabold text-emerald-700">-</span></div>
+      </div>
+
+      <div class="mt-6 flex flex-wrap items-center justify-between gap-3">
+        <button type="button" data-prev-step="3" class="rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm font-bold text-slate-700 hover:bg-slate-100">&larr; Ubah Data</button>
+        <button type="button" id="openConfirmDialogBtn" class="rounded-xl bg-emerald-700 px-5 py-3 text-sm font-bold text-white shadow-sm hover:bg-emerald-800">Kunci Pesanan Sekarang</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Dialog konfirmasi di halaman (tanpa alert/confirm bawaan browser) -->
+  <div id="orderModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/50 p-4 backdrop-blur-xs" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="w-full max-w-md rounded-3xl border border-slate-200 bg-white p-6 shadow-xl">
+      <h3 id="modalTitle" class="text-lg font-extrabold text-slate-900">Pesanan Tercatat!</h3>
+      <p id="modalBodyText" class="mt-2 text-sm text-slate-600"></p>
+      <div class="mt-5 flex justify-end">
+        <button type="button" id="closeModalBtn" class="rounded-xl bg-emerald-700 px-4 py-2.5 text-xs font-bold text-white hover:bg-emerald-800">Tutup</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast notifikasi -->
+  <div id="toastBanner" class="fixed bottom-5 right-5 z-50 hidden rounded-2xl bg-slate-900 px-4 py-3 text-xs font-bold text-white shadow-lg"></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
